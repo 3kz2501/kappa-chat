@@ -1,0 +1,19 @@
+# kappa configuration. Copy to ~/.config/kappa/config.toml.
+# All fields are optional; CLI arguments override anything set here.
+
+# Default channel (URL or bare name) when none is passed on the command line.
+# channel = "somechannel"
+
+# Your handle. Messages that mention it (e.g. "@you") are highlighted.
+# me = "your_handle"
+
+[colors]
+# Colors accept "#rrggbb" hex or a name:
+# black red green yellow blue magenta cyan gray darkgray white
+# Any unparseable value silently falls back to the default below.
+
+# mention_bg  = "#3a2a00"   # background of highlighted self-mention lines
+# timestamp   = "darkgray"  # the HH:MM at each line head
+# status_ok   = "green"     # connected
+# status_warn = "yellow"    # connecting / reconnecting
+# status_err  = "red"       # disconnected

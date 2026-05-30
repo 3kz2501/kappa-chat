@@ -1,0 +1,10 @@
+# Rust build artifacts
+/target
+
+# Local-only AI/agent scratch (notes, settings) — not shared
+.claude/
+**/*.local.md
+
+# Editor / OS noise
+*.swp
+.DS_Store
