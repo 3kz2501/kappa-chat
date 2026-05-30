@@ -2,6 +2,14 @@
 name = "kappa-chat"
 version = "0.1.0"
 edition = "2024"
+description = "A read-only, anonymous Twitch chat viewer for the terminal (TUI)."
+license = "MIT"
+repository = "https://github.com/3kz2501/kappa-chat"
+readme = "README.md"
+keywords = ["twitch", "chat", "tui", "terminal", "irc"]
+categories = ["command-line-utilities"]
+# Agent-guidance files: useful in-repo, but noise in the published crate.
+exclude = ["CLAUDE.md", ".claude/"]
 
 [[bin]]
 name = "kappa"

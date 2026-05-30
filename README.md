@@ -12,7 +12,20 @@ sit in a tmux side-pane while you stream your terminal.
 - Colored usernames (from Twitch, or a stable per-user color), local-time
   timestamps, and self-mention highlighting.
 
+## Install
+
+From [crates.io](https://crates.io/crates/kappa-chat):
+
+```sh
+cargo install kappa-chat
+# installs the `kappa` binary into ~/.cargo/bin
+```
+
+The crate is published as `kappa-chat`; the installed binary is named `kappa`.
+
 ## Build
+
+From source:
 
 ```sh
 cargo build --release
